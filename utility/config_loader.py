@@ -5,7 +5,6 @@ def load_config():
         "PERSONALITY": "config/personality.txt",
         "BEHAVIOR": "config/behavior.txt",
         "RESPONSE RULES": "config/response_rules.txt",
-        "USER PROFILE": "config/user_profile.txt"
     }
 
     config = ""
