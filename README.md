@@ -6,6 +6,7 @@ If you want to run the program, download this repository and in terminal navigat
 then create a virtual environment with these commands: <br>
 CREATE VENV: ```python3 -m venv .venv```<br>
 START VENV: ```source .venv/bin/activate```<br>
+START MODEL: ```python main.py``` <br>
 END VENV: ```deactivate``` <br>
 
 The model folders have been excluded from this repo to save space, they must be downloaded from my hugging face repositories under the 
