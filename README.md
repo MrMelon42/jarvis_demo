@@ -4,8 +4,8 @@ it on other systems.
 
 If you want to run the program, download this repository and in terminal navigate to the folder of the project using cd commands
 then create a virtual environment with these commands: <br>
-CREATE VENV: ```python3 -m venv .venv```br>
-START VENV: ```source .venv/bin/activate```br>
+CREATE VENV: ```python3 -m venv .venv```<br>
+START VENV: ```source .venv/bin/activate```<br>
 END VENV: ```deactivate``` <br>
 
 The model folders have been excluded from this repo to save space, they must be downloaded from my hugging face repositories under the 
