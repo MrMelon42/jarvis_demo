@@ -10,5 +10,5 @@ END VENV: ```deactivate``` <br>
 
 The model folders have been excluded from this repo to save space, they must be downloaded from my hugging face repositories under the 
 Llama 3.2 license. To do this, download each model from these links and place them into the models folder:
-3B Instruct: https://huggingface.co/MrMelon42/llama-3.2-3b-instruct-4bit-mlx/tree/main
+3B Instruct: https://huggingface.co/MrMelon42/llama-3.2-3b-instruct-4bit-mlx/tree/main <br>
 11B Vision Instruct: https://huggingface.co/MrMelon42/llama-3.2-11b-vision-instruct-4bit
